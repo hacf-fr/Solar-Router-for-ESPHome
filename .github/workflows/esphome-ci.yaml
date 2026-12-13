@@ -177,7 +177,7 @@ jobs:
           ccache --show-config
 
       - name: 🚀 Build ESPHome Binary
-        uses: esphome/build-action@v8.1.0
+        uses: esphome/build-action@v8.2.0
         with:
           yaml-file: ${{ matrix.file }}
           version: latest
