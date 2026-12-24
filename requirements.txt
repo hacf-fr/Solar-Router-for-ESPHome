@@ -1,4 +1,4 @@
-esphome==2026.11.3
+esphome==2026.12.2
 mkdocs-git-revision-date-localized-plugin==1.8.0
 mkdocs-glightbox==0.5.3
 mkdocs-include-markdown-plugin==7.3.2
